@@ -1,0 +1,4 @@
+pyrogram==2.0.106
+tgcrypto==1.2.5
+aiohttp==3.9.3
+boto3==1.34.0
